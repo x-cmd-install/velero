@@ -14,11 +14,11 @@ x install velero
 
 ## 代码洞察
 
-合计: **268,661** 行代码（覆盖前 5 种语言、共 **1236** 个文件）。
+合计: **268,654** 行代码（覆盖前 5 种语言、共 **1236** 个文件）。
 
 | 语言 | 代码 | 注释 | 空行 | 文件数 |
 |------|-----:|-----:|-----:|------:|
-| Go | 225,191 | 26,472 | 30,014 | 993 |
+| Go | 225,184 | 26,472 | 30,014 | 993 |
 | Json | 22,339 | 0 | 0 | 12 |
 | Yaml | 10,533 | 71 | 37 | 98 |
 | Sass | 5,666 | 1,079 | 1,303 | 103 |
@@ -26,13 +26,13 @@ x install velero
 
 ## OpenSSF Scorecard 评分
 
-总评分: **6.8 / 10**
+总评分: **6.9 / 10**
 
 评分最低的几项:
 
 - **Token-Permissions** (0/10) — detected GitHub workflow tokens with excessive permissions
-- **Branch-Protection** (-1/10) — internal error: error during branchesHandler.setup: internal error: some github tokens can't read classic branch protect…
 - **Fuzzing** (0/10) — project is not fuzzed
+- **Branch-Protection** (-1/10) — internal error: error during branchesHandler.setup: internal error: some github tokens can't read classic branch protect…
 
 ## 源代码
 
@@ -43,27 +43,27 @@ x install velero
 ## 发布
 
 - **最新版本**: `v1.18.5` (2026-11-30)
-- **最近提交**: 2026-12-01
+- **最近提交**: 2026-12-02
 - **Release 含资产**: 9 个
 
 ## 流行度
 
-- **Star**: 10,393 · **Fork**: 1,659 · **开放 issue**: 4,923 · **贡献者**: 372
+- **Star**: 10,396 · **Fork**: 1,658 · **开放 issue**: 4,924 · **贡献者**: 373
 
 ## 累计统计
 
-- **发布数**: 185 · **已合并 PR**: 4140 · **开放 PR**: 197 · **已关闭 issue**: 4295 · **开放 issue**: 628 · **提交数**: 7128
+- **发布数**: 185 · **已合并 PR**: 4145 · **开放 PR**: 201 · **已关闭 issue**: 4298 · **开放 issue**: 626 · **提交数**: 7130
 
 ## 最近活动
 
 | 时间窗口 | 起始 | 发布 | 已合并 PR | 开放 PR | 已关闭 issue | 开放 issue | 提交 |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-01 | 5 | 0 | 0 | 0 | 0 | 0 |
-| last60d | 2026-10-02 | 5 | 0 | 0 | 0 | 0 | 0 |
-| 90d | 2026-09-02 | 9 | 0 | 0 | 0 | 0 | 0 |
-| last180d | 2026-06-04 | 13 | 0 | 0 | 0 | 0 | 0 |
-| 360d | 2025-12-06 | 22 | 0 | 0 | 0 | 0 | 0 |
-| last720d | 2024-12-11 | 38 | 0 | 0 | 0 | 0 | 0 |
+| 30d | 2026-11-02 | 5 | 0 | 0 | 0 | 0 | 0 |
+| last60d | 2026-10-03 | 5 | 0 | 0 | 0 | 0 | 0 |
+| 90d | 2026-09-03 | 9 | 0 | 0 | 0 | 0 | 0 |
+| last180d | 2026-06-05 | 13 | 0 | 0 | 0 | 0 | 0 |
+| 360d | 2025-12-07 | 22 | 0 | 0 | 0 | 0 | 0 |
+| last720d | 2024-12-12 | 38 | 0 | 0 | 0 | 0 | 0 |
 
 ## Release 资产
 
@@ -88,4 +88,4 @@ velero 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install) �
 
 本页面的数据（card / loc / scorecard / release）由 [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) 自动采集，每日重新生成。**安装行为**（版本选择、平台差异、依赖处理）的改进应提交到上游索引。
 
-_数据快照: `data/card/261201.yml` · 2026-12-01T16:00:44Z._
+_数据快照: `data/card/261202.yml` · 2026-12-02T21:45:18Z._

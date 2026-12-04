@@ -14,11 +14,11 @@ x install velero
 
 ## Code insight
 
-Total: **268,654** lines of code across **1236** files in the top 5 languages.
+Total: **268,812** lines of code across **1237** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Go | 225,184 | 26,472 | 30,014 | 993 |
+| Go | 225,342 | 26,489 | 30,049 | 994 |
 | Json | 22,339 | 0 | 0 | 12 |
 | Yaml | 10,533 | 71 | 37 | 98 |
 | Sass | 5,666 | 1,079 | 1,303 | 103 |
@@ -43,27 +43,27 @@ Lowest-scoring checks:
 ## Release
 
 - **Latest**: `v1.18.5` (2026-11-30)
-- **Last commit**: 2026-12-02
+- **Last commit**: 2026-12-03
 - **Assets in release**: 9
 
 ## Popularity
 
-- **Stars**: 10,396 · **Forks**: 1,658 · **Open issues**: 4,924 · **Contributors**: 373
+- **Stars**: 10,398 · **Forks**: 1,658 · **Open issues**: 4,926 · **Contributors**: 373
 
 ## Totals (cumulative)
 
-- **Releases**: 185 · **Merged PRs**: 4145 · **Open PRs**: 201 · **Closed issues**: 4298 · **Open issues**: 626 · **Commits**: 7130
+- **Releases**: 185 · **Merged PRs**: 4147 · **Open PRs**: 202 · **Closed issues**: 4302 · **Open issues**: 624 · **Commits**: 7131
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-02 | 5 | 0 | 0 | 0 | 0 | 0 |
-| last60d | 2026-10-03 | 5 | 0 | 0 | 0 | 0 | 0 |
-| 90d | 2026-09-03 | 9 | 0 | 0 | 0 | 0 | 0 |
-| last180d | 2026-06-05 | 13 | 0 | 0 | 0 | 0 | 0 |
-| 360d | 2025-12-07 | 22 | 0 | 0 | 0 | 0 | 0 |
-| last720d | 2024-12-12 | 38 | 0 | 0 | 0 | 0 | 0 |
+| 30d | 2026-11-04 | 5 | 0 | 0 | 0 | 0 | 0 |
+| last60d | 2026-10-05 | 5 | 0 | 0 | 0 | 0 | 0 |
+| 90d | 2026-09-05 | 9 | 0 | 0 | 0 | 0 | 0 |
+| last180d | 2026-06-07 | 13 | 0 | 0 | 0 | 0 | 0 |
+| 360d | 2025-12-09 | 22 | 0 | 0 | 0 | 0 | 0 |
+| last720d | 2024-12-14 | 38 | 0 | 0 | 0 | 0 | 0 |
 
 ## Release assets
 
@@ -88,4 +88,4 @@ Install metadata for velero lives in the [x-cmd/install](https://github.com/x-cm
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261202.yml` · 2026-12-02T21:45:17Z._
+_Snapshot: `data/card/261204.yml` · 2026-12-04T02:08:31Z._

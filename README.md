@@ -14,15 +14,15 @@ x install velero
 
 ## Code insight
 
-Total: **268,812** lines of code across **1237** files in the top 5 languages.
+Total: **268,987** lines of code across **1238** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Go | 225,342 | 26,489 | 30,049 | 994 |
+| Go | 225,516 | 26,451 | 30,008 | 994 |
 | Json | 22,339 | 0 | 0 | 12 |
 | Yaml | 10,533 | 71 | 37 | 98 |
 | Sass | 5,666 | 1,079 | 1,303 | 103 |
-| Svg | 2,014 | 15 | 2 | 30 |
+| Svg | 2,015 | 15 | 2 | 31 |
 
 ## OpenSSF Scorecard
 
@@ -43,27 +43,27 @@ Lowest-scoring checks:
 ## Release
 
 - **Latest**: `v1.18.5` (2026-11-30)
-- **Last commit**: 2026-12-03
+- **Last commit**: 2026-12-04
 - **Assets in release**: 9
 
 ## Popularity
 
-- **Stars**: 10,398 · **Forks**: 1,658 · **Open issues**: 4,926 · **Contributors**: 373
+- **Stars**: 10,400 · **Forks**: 1,660 · **Open issues**: 4,929 · **Contributors**: 375
 
 ## Totals (cumulative)
 
-- **Releases**: 185 · **Merged PRs**: 4147 · **Open PRs**: 202 · **Closed issues**: 4302 · **Open issues**: 624 · **Commits**: 7131
+- **Releases**: 185 · **Merged PRs**: 4151 · **Open PRs**: 209 · **Closed issues**: 4304 · **Open issues**: 625 · **Commits**: 7134
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-04 | 5 | 0 | 0 | 0 | 0 | 0 |
-| last60d | 2026-10-05 | 5 | 0 | 0 | 0 | 0 | 0 |
-| 90d | 2026-09-05 | 9 | 0 | 0 | 0 | 0 | 0 |
-| last180d | 2026-06-07 | 13 | 0 | 0 | 0 | 0 | 0 |
-| 360d | 2025-12-09 | 22 | 0 | 0 | 0 | 0 | 0 |
-| last720d | 2024-12-14 | 38 | 0 | 0 | 0 | 0 | 0 |
+| 30d | 2026-11-05 | 5 | 0 | 0 | 0 | 0 | 0 |
+| last60d | 2026-10-06 | 5 | 0 | 0 | 0 | 0 | 0 |
+| 90d | 2026-09-06 | 9 | 0 | 0 | 0 | 0 | 0 |
+| last180d | 2026-06-08 | 13 | 0 | 0 | 0 | 0 | 0 |
+| 360d | 2025-12-10 | 22 | 0 | 0 | 0 | 0 | 0 |
+| last720d | 2024-12-15 | 38 | 0 | 0 | 0 | 0 | 0 |
 
 ## Release assets
 
@@ -88,4 +88,4 @@ Install metadata for velero lives in the [x-cmd/install](https://github.com/x-cm
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261204.yml` · 2026-12-04T02:08:31Z._
+_Snapshot: `data/card/261205.yml` · 2026-12-05T07:34:55Z._

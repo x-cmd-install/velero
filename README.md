@@ -52,18 +52,18 @@ Lowest-scoring checks:
 
 ## Totals (cumulative)
 
-- **Releases**: 185 · **Merged PRs**: 4177 · **Open PRs**: 209 · **Closed issues**: 4315 · **Open issues**: 636 · **Commits**: 7181
+- **Releases**: 185 · **Merged PRs**: 4177 · **Open PRs**: 210 · **Closed issues**: 4315 · **Open issues**: 636 · **Commits**: 7181
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-18 | 4 | 0 | 0 | 0 | 0 | 0 |
-| last60d | 2026-10-19 | 5 | 0 | 0 | 0 | 0 | 0 |
-| 90d | 2026-09-19 | 8 | 0 | 0 | 0 | 0 | 0 |
-| last180d | 2026-06-21 | 12 | 0 | 0 | 0 | 0 | 0 |
-| 360d | 2025-12-23 | 22 | 0 | 0 | 0 | 0 | 0 |
-| last720d | 2024-12-28 | 36 | 0 | 0 | 0 | 0 | 0 |
+| 30d | 2026-11-19 | 3 | 0 | 0 | 0 | 0 | 0 |
+| last60d | 2026-10-20 | 5 | 0 | 0 | 0 | 0 | 0 |
+| 90d | 2026-09-20 | 8 | 0 | 0 | 0 | 0 | 0 |
+| last180d | 2026-06-22 | 12 | 0 | 0 | 0 | 0 | 0 |
+| 360d | 2025-12-24 | 22 | 0 | 0 | 0 | 0 | 0 |
+| last720d | 2024-12-29 | 36 | 0 | 0 | 0 | 0 | 0 |
 
 ## Release assets
 
@@ -88,4 +88,4 @@ Install metadata for velero lives in the [x-cmd/install](https://github.com/x-cm
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261218.yml` · 2026-12-18T05:16:34Z._
+_Snapshot: `data/card/261219.yml` · 2026-12-19T05:07:58Z._

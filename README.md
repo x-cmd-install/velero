@@ -14,11 +14,11 @@ x install velero
 
 ## Code insight
 
-Total: **271,236** lines of code across **1244** files in the top 5 languages.
+Total: **271,320** lines of code across **1245** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Go | 227,763 | 26,666 | 30,224 | 999 |
+| Go | 227,847 | 26,710 | 30,240 | 1000 |
 | Json | 22,339 | 0 | 0 | 12 |
 | Yaml | 10,533 | 71 | 37 | 98 |
 | Sass | 5,666 | 1,079 | 1,303 | 103 |
@@ -48,22 +48,22 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 10,414 · **Forks**: 1,670 · **Open issues**: 4,951 · **Contributors**: 380
+- **Stars**: 10,414 · **Forks**: 1,669 · **Open issues**: 4,951 · **Contributors**: 380
 
 ## Totals (cumulative)
 
-- **Releases**: 185 · **Merged PRs**: 4178 · **Open PRs**: 213 · **Closed issues**: 4316 · **Open issues**: 635 · **Commits**: 7184
+- **Releases**: 185 · **Merged PRs**: 4185 · **Open PRs**: 212 · **Closed issues**: 4318 · **Open issues**: 633 · **Commits**: 7187
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-21 | 3 | 0 | 0 | 0 | 0 | 0 |
-| last60d | 2026-10-22 | 5 | 0 | 0 | 0 | 0 | 0 |
-| 90d | 2026-09-22 | 7 | 0 | 0 | 0 | 0 | 0 |
-| last180d | 2026-06-24 | 12 | 0 | 0 | 0 | 0 | 0 |
-| 360d | 2025-12-26 | 22 | 0 | 0 | 0 | 0 | 0 |
-| last720d | 2024-12-31 | 36 | 0 | 0 | 0 | 0 | 0 |
+| 30d | 2026-11-22 | 3 | 0 | 0 | 0 | 0 | 0 |
+| last60d | 2026-10-23 | 5 | 0 | 0 | 0 | 0 | 0 |
+| 90d | 2026-09-23 | 7 | 0 | 0 | 0 | 0 | 0 |
+| last180d | 2026-06-25 | 11 | 0 | 0 | 0 | 0 | 0 |
+| 360d | 2025-12-27 | 22 | 0 | 0 | 0 | 0 | 0 |
+| last720d | 2025-01-01 | 36 | 0 | 0 | 0 | 0 | 0 |
 
 ## Release assets
 
@@ -88,4 +88,4 @@ Install metadata for velero lives in the [x-cmd/install](https://github.com/x-cm
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261221.yml` · 2026-12-21T05:24:50Z._
+_Snapshot: `data/card/261222.yml` · 2026-12-22T06:38:38Z._

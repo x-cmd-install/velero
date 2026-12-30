@@ -48,22 +48,22 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 10,428 · **Forks**: 1,679 · **Open issues**: 4,957 · **Contributors**: 383
+- **Stars**: 10,428 · **Forks**: 1,681 · **Open issues**: 4,957 · **Contributors**: 383
 
 ## Totals (cumulative)
 
-- **Releases**: 185 · **Merged PRs**: 4199 · **Open PRs**: 213 · **Closed issues**: 4324 · **Open issues**: 633 · **Commits**: 7205
+- **Releases**: 185 · **Merged PRs**: 4199 · **Open PRs**: 217 · **Closed issues**: 4324 · **Open issues**: 633 · **Commits**: 7205
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-29 | 1 | 0 | 0 | 0 | 0 | 0 |
-| last60d | 2026-10-30 | 5 | 0 | 0 | 0 | 0 | 0 |
-| 90d | 2026-09-30 | 5 | 0 | 0 | 0 | 0 | 0 |
-| last180d | 2026-07-02 | 10 | 0 | 0 | 0 | 0 | 0 |
-| 360d | 2026-01-03 | 21 | 0 | 0 | 0 | 0 | 0 |
-| last720d | 2025-01-08 | 36 | 0 | 0 | 0 | 0 | 0 |
+| 30d | 2026-11-30 | 1 | 0 | 0 | 0 | 0 | 0 |
+| last60d | 2026-10-31 | 5 | 0 | 0 | 0 | 0 | 0 |
+| 90d | 2026-10-01 | 5 | 0 | 0 | 0 | 0 | 0 |
+| last180d | 2026-07-03 | 10 | 0 | 0 | 0 | 0 | 0 |
+| 360d | 2026-01-04 | 21 | 0 | 0 | 0 | 0 | 0 |
+| last720d | 2025-01-09 | 36 | 0 | 0 | 0 | 0 | 0 |
 
 ## Release assets
 
@@ -88,4 +88,4 @@ Install metadata for velero lives in the [x-cmd/install](https://github.com/x-cm
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261229.yml` · 2026-12-29T07:12:13Z._
+_Snapshot: `data/card/261230.yml` · 2026-12-30T06:08:28Z._
